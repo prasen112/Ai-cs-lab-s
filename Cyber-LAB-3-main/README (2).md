@@ -39,5 +39,5 @@ To classify cyber activities as Normal or Attack using a Dense Neural Network an
 - simple_cyber_activity.csv
 
 
-Aniket Singh
-2501012308
+PRASEN PANWAR
+2401010307
