@@ -1,7 +1,7 @@
 # Assignment 2 – Decision Tree Classification
 
-**Student Name:** Aniket Singh
-**Roll Number:** 2501012308
+**Student Name:** Prasen Panwar
+**Roll Number:** 2401010307
 **Assignment:** 2
 **Language:** Python
 **Environment:** Google Colab / Jupyter Notebook
