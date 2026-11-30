@@ -4,7 +4,7 @@
 **Roll Number:** 2401010307
 **Course:** ENSP355 – AI in Cyber Security  
 **Institution:** K.R. Mangalam University, School of Engineering & Technology  
-**Academic Year:** 2026–27
+
 
 ## Aim
 To generate confidence-aware login predictions, explain the model using feature importance, test sensitivity to one controlled input change, mask identifiers, and produce responsible alerts with human-review guidance.
